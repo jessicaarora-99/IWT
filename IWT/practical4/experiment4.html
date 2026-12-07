@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #fff8f0;
+    text-align: center;
+}
+
+header {
+    background: #b83227;
+    color: white;
+    padding: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    background: #333;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+h2 {
+    color: #b83227;
+    margin: 15px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+}
+
+.card {
+    width: 22%;
+    min-width: 180px;
+    padding: 10px;
+    border: 2px solid #e5c7ae;
+    border-radius: 10px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.price {
+    color: #b83227;
+    font-weight: bold;
+}
+
+button {
+    background: #b83227;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.about {
+    background: #f5e5d6;
+    padding: 8px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 8px;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Foodie's Corner</h1>
+    <p>Fresh, Tasty and Delicious Food</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<h2 id="menu">Our Food Menu</h2>
+
+<section class="menu">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Cheese burger">
+        <h3>Cheese Burger</h3>
+        <p>Fresh burger with cheese and vegetables.</p>
+        <p class="price">₹149</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza">
+        <h3>Veg Pizza</h3>
+        <p>Pizza topped with cheese and vegetables.</p>
+        <p class="price">₹199</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400" alt="Noodles">
+        <h3>Hakka Noodles</h3>
+        <p>Hot noodles with fresh vegetables.</p>
+        <p class="price">₹129</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400" alt="Margherita pizza">
+        <h3>Margherita Pizza</h3>
+        <p>Classic pizza with extra cheese.</p>
+        <p class="price">₹179</p>
+        <button>Order Now</button>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+    <h3>About Us</h3>
+    <p>We serve fresh and delicious food at affordable prices.</p>
+</section>
+
+<footer id="contact">
+    <p>Contact: foodiescorner@example.com | © 2026 Foodie's Corner</p>
+</footer>
+
+</body>
+</html>
