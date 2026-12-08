@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Student Registration</title>
+</head>
+<body bgcolor="#E6F2F8">
+
+<center>
+    <h1>ABC COLLEGE OF TECHNOLOGY</h1>
+    <h2>ONLINE ADMISSION & REGISTRATION FORM</h2>
+    <h3>Academic Year 2026-27</h3>
+    <p>Register today to begin your academic journey with us!</p>
+</center>
+<hr>
+
+<form>
+    <fieldset>
+        <legend><b>1. Student Profile</b></legend>
+
+        Application ID:
+        <input type="text" value="ABC2026" readonly>
+        &nbsp;&nbsp; Admission Type:
+        <select required>
+            <option value="">Select</option>
+            <option>Regular</option>
+            <option>Management</option>
+            <option>Scholarship</option>
+        </select>
+        <br><br>
+
+        Full Name:
+        <input type="text" placeholder="Student name"
+        minlength="3" maxlength="30"
+        pattern="[A-Za-z ]+" required>
+
+        &nbsp;&nbsp; Date of Birth:
+        <input type="date" min="1990-01-01"
+        max="2010-12-31" required>
+        <br><br>
+
+        Email:
+        <input type="email" placeholder="example@gmail.com" required>
+
+        &nbsp;&nbsp; Password:
+        <input type="password" minlength="8"
+        maxlength="16" required>
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" pattern="[0-9]{10}"
+        placeholder="10 digit number" required>
+
+        &nbsp;&nbsp; Gender:
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        Blood Group:
+        <select required>
+            <option value="">Select Group</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>O+</option><option>O-</option>
+            <option>AB+</option><option>AB-</option>
+        </select>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>2. Parent / Guardian Details</b></legend>
+
+        Father's Name:
+        <input type="text" minlength="3" maxlength="30" required>
+
+        &nbsp;&nbsp; Mother's Name:
+        <input type="text" minlength="3" maxlength="30" required>
+        <br><br>
+
+        Guardian Contact:
+        <input type="tel" pattern="[0-9]{10}" required>
+
+        &nbsp;&nbsp; Parent's Occupation:
+        <input type="text" maxlength="40">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>3. Course & Academic Details</b></legend>
+
+        Select Department:
+        <select required>
+            <option value="">Choose Department</option>
+            <option>Computer Science</option>
+            <option>Mechanical Engineering</option>
+            <option>Electrical Engineering</option>
+            <option>Business Administration</option>
+            <option>Commerce</option>
+        </select>
+
+        &nbsp;&nbsp; Course:
+        <select required>
+            <option value="">Choose Course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Com</option>
+        </select>
+        <br><br>
+
+        Admission Year:
+        <input type="number" min="2026" max="2027" required>
+
+        &nbsp;&nbsp; Previous Qualification:
+        <select required>
+            <option value="">Select Qualification</option>
+            <option>Class 12</option>
+            <option>Diploma</option>
+            <option>Graduation</option>
+        </select>
+        <br><br>
+
+        Previous Board Percentage:
+        <input type="number" min="0" max="100"
+        step="0.01" required>
+
+        &nbsp;&nbsp; Passing Year:
+        <input type="number" min="2015" max="2026" required>
+        <br><br>
+
+        Choose Interests:
+        <input type="checkbox"> Sports
+        <input type="checkbox"> Coding
+        <input type="checkbox"> Music
+        <input type="checkbox"> Dance
+        <input type="checkbox"> Photography
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>4. Address & Communication</b></legend>
+
+        Permanent Address:
+        <br>
+        <textarea rows="3" cols="65" minlength="10"
+        maxlength="150" placeholder="Enter complete address"
+        required></textarea>
+        <br><br>
+
+        City:
+        <input type="text" required>
+
+        State:
+        <input type="text" required>
+
+        PIN Code:
+        <input type="text" pattern="[0-9]{6}"
+        maxlength="6" placeholder="6 digit PIN" required>
+        <br><br>
+
+        Country:
+        <select required>
+            <option>India</option>
+            <option>Nepal</option>
+            <option>Other</option>
+        </select>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>5. Documents & Declaration</b></legend>
+
+        Upload Photograph:
+        <input type="file" accept="image/*" required>
+        <br><br>
+
+        Upload Marksheet:
+        <input type="file" accept=".pdf,.jpg,.png" required>
+        <br><br>
+
+        Why do you want to join this college?
+        <br>
+        <textarea rows="3" cols="65" minlength="10"
+        maxlength="200" placeholder="Write your answer"></textarea>
+        <br><br>
+
+        <input type="checkbox" required>
+        I declare that all the information provided is true and correct.
+    </fieldset>
+
+    <br>
+
+    <center>
+        <h3>Review Your Details Before Submission</h3>
+        <button type="submit">SUBMIT APPLICATION</button>
+        &nbsp;&nbsp;
+        <button type="reset">RESET FORM</button>
+        <br><br>
+        <input type="button" value="Print Form"
+        onclick="window.print()">
+    </center>
+</form>
+
+<hr>
+<center>
+    <h3>ABC College of Technology</h3>
+    <p>Admission Helpdesk: admission@abccollege.edu</p>
+    <p>Contact: 1800-123-4567</p>
+    <p>© 2026 All Rights Reserved</p>
+</center>
+
+</body>
+</html>
